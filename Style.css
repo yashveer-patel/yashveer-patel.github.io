@@ -176,3 +176,91 @@ section p {
     color: white;
     text-decoration: underline;
 }
+/* Mobile and Tablet Responsiveness */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 22px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+        margin-bottom: 20px;
+        overflow-wrap: anywhere;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    .credential {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .credential img {
+        width: 220px;
+        max-width: 100%;
+        height: auto;
+        align-self: center;
+    }
+
+    .credential .nvidia-badge {
+        width: 350px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .skill {
+        padding: 15px;
+    }
+
+    .project {
+        padding: 15px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+
+    footer a {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+}
